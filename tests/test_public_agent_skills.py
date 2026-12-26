@@ -237,10 +237,10 @@ class PublicAgentSkillTests(unittest.TestCase):
         self.assertNotIn("find the exact repository's open Issue labeled", adoption)
 
     def test_readme_uses_distinct_adoption_overview_and_procedure_headings(self):
-        readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertIn("## Adoption overview", readme)
-        self.assertIn("## Run an adoption preview", readme)
-        self.assertNotIn("## Adopt an existing repository", readme)
+        template_readme = (ROOT / "docs/bootstrap-template-reference.md").read_text(encoding="utf-8")
+        self.assertIn("## Adoption overview", template_readme)
+        self.assertIn("## Run an adoption preview", template_readme)
+        self.assertNotIn("## Adopt an existing repository", template_readme)
 
     def test_package_integrity_docs_match_the_implemented_contract(self):
         contract = (ROOT / "docs/architecture/package-integrity-contract.md").read_text(encoding="utf-8")

@@ -13,7 +13,7 @@ class GatewayOperationRoutingContractTests(unittest.TestCase):
         cls.routing = (ROOT / "docs/gateway-operation-routing.md").read_text()
         cls.agents = (ROOT / "AGENTS.md").read_text()
         cls.capabilities = (ROOT / ".github/agent-capabilities.md").read_text()
-        cls.readme = (ROOT / "README.md").read_text()
+        cls.readme = (ROOT / "docs/bootstrap-template-reference.md").read_text()
 
     def test_distinguishes_task_runner_from_central_control_plane(self):
         for text in (self.routing, self.agents, self.capabilities):
