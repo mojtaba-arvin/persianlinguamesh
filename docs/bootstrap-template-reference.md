@@ -280,7 +280,7 @@ Bootstrap installs a **target-local, read-only task-v1** workflow for `inspect`,
 
 Privileged operations use the operator-configured central GitHub Agent Gateway repository's Issue Inbox and its GitHub App. **A dedicated Gateway ChatGPT tool, MCP server, or connector is not required.** An agent submits and reads the request through ordinary authenticated GitHub Issue create/read operations in the configured Gateway repository; GitHub Actions and the Gateway App execute the registered privileged operation. A missing direct connector mutation is therefore a routing signal to Gateway, not a tooling blocker. The operator's App must be installed on each target repository with the minimum permissions required. App credentials stay in the Gateway repository and are never copied into targets.
 
-The exact routing, visibility checks, request envelope, result verification, and GH-005 guarded ref-deletion procedure are documented in [Gateway operation routing](gateway-operation-routing.md). Template adopters must configure their own Gateway locator and App installation; no upstream operator's Gateway instance is assumed.
+The exact routing, visibility checks, request envelope, result verification, and GH-005 guarded ref-deletion procedure are documented in [Gateway operation routing](gateway-operation-routing.md) (`docs/gateway-operation-routing.md` in the repository). Template adopters must configure their own Gateway locator and App installation; no upstream operator's Gateway instance is assumed.
 
 
 ## Release lifecycle and compatibility
